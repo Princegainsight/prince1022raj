@@ -73,22 +73,21 @@ nav.show{transform:translateY(0);}
   position:relative;z-index:10;min-height:100vh;
   display:flex;align-items:center;
   padding:80px clamp(18px,5vw,60px) 60px;
-  padding-right:clamp(18px,5vw,60px); /* content left side */
 }
-/* Push content left, leave right for spider on desktop */
-@media(min-width:700px){
-  .section .inner{max-width:55vw;}
-}
+@media(min-width:700px){.section .inner{max-width:58vw;}}
+@media(max-width:699px){.section .inner{max-width:100%;}}
 
 /* GLASS CARD */
 .card{background:rgba(0,0,8,.84);border:1px solid rgba(255,255,255,.08);
   backdrop-filter:blur(22px);border-left:4px solid #E31C24;
   padding:clamp(18px,3.5vw,38px);max-width:min(560px,100%);}
 .ey{font-size:10px;font-weight:700;letter-spacing:4px;text-transform:uppercase;
-  color:#E31C24;margin-bottom:11px;display:flex;align-items:center;gap:10px;}
+  color:#E31C24;margin-bottom:11px;display:flex;align-items:center;gap:10px;
+  text-shadow:0 0 20px rgba(227,28,36,0.5);}
 .ey::before{content:'';width:24px;height:1px;background:#E31C24;}
 .sec-title{font-family:'Bebas Neue',cursive;font-size:clamp(32px,5.5vw,64px);
-  letter-spacing:2px;margin-bottom:14px;color:#fff;}
+  letter-spacing:2px;margin-bottom:14px;color:#fff;
+  text-shadow:0 2px 20px rgba(0,0,0,0.9),0 0 40px rgba(0,0,0,0.6);}
 
 /* HERO */
 .h-name{font-family:'Bebas Neue',cursive;font-size:clamp(50px,10vw,110px);
@@ -101,7 +100,7 @@ nav.show{transform:translateY(0);}
   background:#E31C24;transform:scaleX(0);transform-origin:left;
   transition:transform .9s .55s cubic-bezier(.16,1,.3,1);}
 .h-name em.in::after{transform:scaleX(1);}
-.h-sub{font-size:clamp(13px,1.6vw,15px);color:rgba(255,255,255,.65);line-height:1.8;
+.h-sub{font-size:clamp(13px,1.6vw,15px);color:rgba(255,255,255,.88);line-height:1.8;text-shadow:0 1px 10px rgba(0,0,0,0.8);
   margin-bottom:20px;opacity:0;transform:translateY(16px);transition:all .75s .3s;}
 .h-sub.in{opacity:1;transform:translateY(0);}
 .roles{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:22px;}
@@ -127,17 +126,20 @@ nav.show{transform:translateY(0);}
 .btn-o:hover{border-color:#fff;transform:translateY(-2px);}
 
 /* EXP */
-.exp-item{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.06);
+.exp-item{background:rgba(2,2,14,0.82);border:1px solid rgba(255,255,255,.09);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
   padding:17px 19px;margin-top:11px;border-left:3px solid transparent;
   transition:all .38s;opacity:0;transform:translateX(-16px);}
 .exp-item.in{opacity:1;transform:translateX(0);}
 .exp-item:hover{border-left-color:#E31C24;background:rgba(227,28,36,.05);transform:translateX(4px);}
 .exp-h{display:flex;justify-content:space-between;flex-wrap:wrap;gap:5px;margin-bottom:3px;}
-.exp-co{font-family:'Bebas Neue',cursive;font-size:19px;letter-spacing:1px;}
-.exp-dt{font-size:10px;color:rgba(255,255,255,.28);padding:2px 7px;background:rgba(255,255,255,.04);}
+.exp-co{font-family:'Bebas Neue',cursive;font-size:19px;letter-spacing:1px;
+  color:#fff;text-shadow:0 1px 12px rgba(0,0,0,0.9);}
+.exp-dt{font-size:10px;color:rgba(255,255,255,.7);padding:3px 8px;
+  background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.12);}
 .exp-role{font-size:11px;font-weight:700;letter-spacing:1px;color:#E31C24;text-transform:uppercase;margin-bottom:9px;}
 .exp-ul{list-style:none;}
-.exp-ul li{font-size:13px;color:rgba(255,255,255,.65);line-height:1.6;padding:3px 0 3px 13px;position:relative;}
+.exp-ul li{font-size:13px;color:rgba(255,255,255,.88);line-height:1.6;padding:3px 0 3px 13px;position:relative;text-shadow:0 1px 8px rgba(0,0,0,0.8);}
 .exp-ul li::before{content:'';position:absolute;left:0;top:10px;width:7px;height:1px;background:#E31C24;}
 .exp-tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:9px;}
 .etag{font-size:9px;font-weight:600;padding:2px 8px;
@@ -158,7 +160,7 @@ nav.show{transform:translateY(0);}
 /* PROJECTS */
 .proj-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));
   gap:12px;margin-top:13px;max-width:min(720px,100%);}
-.proj{background:rgba(0,0,8,.84);border:1px solid rgba(255,255,255,.07);backdrop-filter:blur(18px);
+.proj{background:rgba(2,2,14,.90);border:1px solid rgba(255,255,255,.10);backdrop-filter:blur(18px);
   overflow:hidden;opacity:0;transform:translateY(22px);transition:all .75s cubic-bezier(.16,1,.3,1);}
 .proj.in{opacity:1;transform:translateY(0);}
 .proj:hover{border-color:rgba(227,28,36,.4);transform:translateY(-4px);}
@@ -178,7 +180,7 @@ nav.show{transform:translateY(0);}
 /* AWARDS */
 .aw-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));
   gap:11px;margin-top:13px;max-width:min(720px,100%);}
-.aw{background:rgba(0,0,8,.84);border:1px solid rgba(255,215,0,.11);backdrop-filter:blur(18px);
+.aw{background:rgba(2,2,14,.90);border:1px solid rgba(255,215,0,.15);backdrop-filter:blur(18px);
   padding:17px;border-top:3px solid var(--gold);
   opacity:0;transform:scale(.93);transition:all .65s cubic-bezier(.16,1,.3,1);}
 .aw.in{opacity:1;transform:scale(1);}
@@ -218,6 +220,45 @@ nav.show{transform:translateY(0);}
 .edu-meta{display:flex;gap:14px;}
 .edu-mi strong{display:block;font-family:'Bebas Neue',cursive;font-size:21px;}
 .edu-mi span{font-size:9px;color:rgba(255,255,255,.32);letter-spacing:1px;}
+
+/* ── PROJECT ACTION BUTTONS ── */
+.proj-actions{margin-top:12px;}
+.proj-btn{display:inline-flex;align-items:center;gap:7px;
+  padding:9px 18px;background:#E31C24;color:#fff;border:none;
+  font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;
+  cursor:pointer;text-decoration:none;transition:all .2s;
+  clip-path:polygon(0 0,calc(100% - 7px) 0,100% 7px,100% 100%,7px 100%,0 calc(100% - 7px));}
+.proj-btn:hover{background:#c0141b;transform:translateY(-1px);box-shadow:0 6px 20px rgba(227,28,36,.4);}
+.proj-tag-note{font-size:10px;color:rgba(255,255,255,.32);letter-spacing:1px;
+  border:1px solid rgba(255,255,255,.1);padding:5px 10px;display:inline-block;}
+
+/* ── VIDEO MODAL ── */
+#vid-modal{
+  display:none;position:fixed;inset:0;z-index:9000;
+  background:rgba(0,0,0,.92);
+  align-items:center;justify-content:center;
+  padding:clamp(12px,3vw,40px);}
+#vid-modal.open{display:flex;}
+.vid-box{
+  position:relative;width:100%;max-width:min(860px,96vw);
+  background:#000;border:1px solid rgba(227,28,36,.35);
+  box-shadow:0 0 60px rgba(227,28,36,.25);}
+.vid-header{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px 18px;border-bottom:1px solid rgba(255,255,255,.08);}
+.vid-title{font-family:'Bebas Neue',cursive;font-size:18px;letter-spacing:2px;color:#fff;}
+.vid-close{
+  width:32px;height:32px;background:rgba(227,28,36,.15);border:1px solid rgba(227,28,36,.4);
+  color:#fff;font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;
+  transition:background .2s;flex-shrink:0;}
+.vid-close:hover{background:#E31C24;}
+.vid-ratio{position:relative;padding-top:56.25%;/* 16:9 */}
+.vid-ratio iframe{position:absolute;inset:0;width:100%;height:100%;border:none;}
+.vid-footer{
+  padding:12px 18px;font-size:11px;color:rgba(255,255,255,.35);
+  letter-spacing:1px;display:flex;align-items:center;gap:10px;}
+.vid-footer a{color:#E31C24;text-decoration:none;font-weight:600;}
+.vid-footer a:hover{text-decoration:underline;}
 </style>
 </head>
 <body>
@@ -284,7 +325,7 @@ nav.show{transform:translateY(0);}
 
 <section class="section" id="s1">
   <div class="inner" style="width:100%;">
-    <div class="ey">Where I have worked</div><div class="sec-title">Experience</div>
+    <div style="display:inline-block;background:rgba(2,2,14,0.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);padding:18px 24px 14px;border-left:4px solid #E31C24;margin-bottom:4px;"><div class="ey">Where I have worked</div><div class="sec-title">Experience</div></div>
     <div class="exp-item" id="ei0">
       <div class="exp-h"><div class="exp-co">Gainsight</div><div class="exp-dt">April 2025 - Present</div></div>
       <div class="exp-role">CS Solutions Consultant &amp; Forward Deployed Engineer</div>
@@ -340,18 +381,18 @@ nav.show{transform:translateY(0);}
 
 <section class="section" id="s3">
   <div class="inner" style="width:100%;">
-    <div class="ey">What I have built</div><div class="sec-title">Projects</div>
+    <div style="display:inline-block;background:rgba(2,2,14,0.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);padding:18px 24px 14px;border-left:4px solid #E31C24;margin-bottom:4px;"><div class="ey">What I have built</div><div class="sec-title">Projects</div></div>
     <div class="proj-grid">
-      <div class="proj" id="pj0"><div class="proj-bar"></div><div class="proj-top"><div class="proj-n">01</div><div class="proj-title">Instance Review App</div><div class="proj-org">Gainsight, 2025</div></div><div class="proj-bot"><div class="proj-desc">Mapped workflows, co-built automation via Gainsight APIs. Now standard CS workflow.</div><div class="proj-impact">600%+ time saved</div><div class="proj-stack"><span class="pst">Gainsight APIs</span><span class="pst">JavaScript</span><span class="pst">REST API</span></div></div></div>
-      <div class="proj" id="pj1"><div class="proj-bar"></div><div class="proj-top"><div class="proj-n">02</div><div class="proj-title">Automate Hub</div><div class="proj-org">automatehub.netlify.app</div></div><div class="proj-bot"><div class="proj-desc">Solo-built data sorting and email personalisation app. Delivered team-adopted production solution.</div><div class="proj-impact">10-15% faster</div><div class="proj-stack"><span class="pst">HTML</span><span class="pst">CSS</span><span class="pst">JavaScript</span><span class="pst">ServiceNow API</span></div></div></div>
-      <div class="proj" id="pj2"><div class="proj-bar"></div><div class="proj-top"><div class="proj-n">03</div><div class="proj-title">Online Exam System</div><div class="proj-org">Jain University, 2022-23</div></div><div class="proj-bot"><div class="proj-desc">Full-stack MCQ platform with anti-cheating logic. Deployed institution-wide.</div><div class="proj-impact">30-40% time saved</div><div class="proj-stack"><span class="pst">HTML</span><span class="pst">CSS</span><span class="pst">JS</span><span class="pst">PHP</span><span class="pst">MySQL</span></div></div></div>
+      <div class="proj" id="pj0"><div class="proj-bar"></div><div class="proj-top"><div class="proj-n">01</div><div class="proj-title">Instance Review App</div><div class="proj-org">Gainsight, 2025</div></div><div class="proj-bot"><div class="proj-desc">Mapped workflows, co-built automation via Gainsight APIs. Now standard CS workflow.</div><div class="proj-impact">600%+ time saved</div><div class="proj-stack"><span class="pst">Gainsight APIs</span><span class="pst">JavaScript</span><span class="pst">REST API</span></div><div class="proj-actions"><span class="proj-tag-note">Internal tool — NDA protected</span></div></div></div>
+      <div class="proj" id="pj1"><div class="proj-bar"></div><div class="proj-top"><div class="proj-n">02</div><div class="proj-title">Automate Hub</div><div class="proj-org">automatehub.netlify.app</div></div><div class="proj-bot"><div class="proj-desc">Solo-built data sorting and email personalisation app. Delivered team-adopted production solution.</div><div class="proj-impact">10-15% faster</div><div class="proj-stack"><span class="pst">HTML</span><span class="pst">CSS</span><span class="pst">JavaScript</span><span class="pst">ServiceNow API</span></div><div class="proj-actions"><a href="https://automatehub.netlify.app" target="_blank" class="proj-btn" onclick="event.stopPropagation()">&#9654; Visit Live Site</a></div></div></div>
+      <div class="proj" id="pj2"><div class="proj-bar"></div><div class="proj-top"><div class="proj-n">03</div><div class="proj-title">Online Exam System</div><div class="proj-org">Jain University, 2022-23</div></div><div class="proj-bot"><div class="proj-desc">Full-stack MCQ platform with anti-cheating logic. Deployed institution-wide.</div><div class="proj-impact">30-40% time saved</div><div class="proj-stack"><span class="pst">HTML</span><span class="pst">CSS</span><span class="pst">JS</span><span class="pst">PHP</span><span class="pst">MySQL</span></div><div class="proj-actions"><button class="proj-btn" onclick="openVideo();event.stopPropagation()">&#9654; Watch Demo</button></div></div></div>
     </div>
   </div>
 </section>
 
 <section class="section" id="s4">
   <div class="inner" style="width:100%;">
-    <div class="ey">Recognition earned</div><div class="sec-title">Awards</div>
+    <div style="display:inline-block;background:rgba(2,2,14,0.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);padding:18px 24px 14px;border-left:4px solid #E31C24;margin-bottom:4px;"><div class="ey">Recognition earned</div><div class="sec-title">Awards</div></div>
     <div class="aw-grid">
       <div class="aw" id="aw0"><div class="aw-yr">2025</div><div class="aw-title">Rookie of the Quarter</div><div class="aw-org">Gainsight</div><div class="aw-desc">Exceptional cross-functional impact and account performance within the first quarter.</div></div>
       <div class="aw" id="aw1"><div class="aw-yr">2024</div><div class="aw-title">Top Performer Award</div><div class="aw-org">GlobalLogic</div><div class="aw-desc">Best performer on Adobe Campaign enterprise support team for outstanding technical delivery.</div></div>
@@ -384,10 +425,56 @@ nav.show{transform:translateY(0);}
   </div>
 </section>
 
+<!-- VIDEO MODAL -->
+<div id="vid-modal" role="dialog" aria-modal="true" aria-label="Project Demo Video">
+  <div class="vid-box">
+    <div class="vid-header">
+      <div class="vid-title">Online Examination System — Demo</div>
+      <button class="vid-close" id="vid-close-btn" aria-label="Close video">&#x2715;</button>
+    </div>
+    <div class="vid-ratio">
+      <iframe id="yt-frame"
+        src=""
+        title="Online Examination System Demo"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+    </div>
+    <div class="vid-footer">
+      <span>&#9654; Online Exam System · Jain University 2022-23</span>
+      <a href="https://youtu.be/zY9u9KDz09o" target="_blank" rel="noopener">Open on YouTube &#8599;</a>
+    </div>
+  </div>
+</div>
+
 <script>
 // Global helpers — accessible from inline onclick handlers
 function go(id){document.getElementById(id).scrollIntoView({behavior:'smooth'});}
 function cm(){var m=document.getElementById('mob'),h=document.getElementById('ham');m.classList.remove('open');h.classList.remove('open');document.body.style.overflow='';}
+
+var YT_SRC='https://www.youtube.com/embed/zY9u9KDz09o?autoplay=1&rel=0&modestbranding=1';
+function openVideo(){
+  var modal=document.getElementById('vid-modal');
+  var frame=document.getElementById('yt-frame');
+  frame.src=YT_SRC;
+  modal.classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeVideo(){
+  var modal=document.getElementById('vid-modal');
+  var frame=document.getElementById('yt-frame');
+  modal.classList.remove('open');
+  frame.src=''; // stop video
+  document.body.style.overflow='';
+}
+// Close modal on backdrop click or Escape key
+document.addEventListener('DOMContentLoaded',function(){
+  var modal=document.getElementById('vid-modal');
+  var closeBtn=document.getElementById('vid-close-btn');
+  if(closeBtn) closeBtn.addEventListener('click',function(){closeVideo();});
+  if(modal) modal.addEventListener('click',function(e){if(e.target===modal)closeVideo();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeVideo();});
+});
 </script>
 <script>
 (function(){
@@ -508,12 +595,20 @@ function drawCity(t){
     if(b.hA){c.save();c.globalAlpha=b.al*.85;c.strokeStyle='rgba(160,170,180,.88)';c.lineWidth=.8;c.beginPath();c.moveTo(b.bx+b.bw/2,b.by);c.lineTo(b.bx+b.bw/2,b.by-b.aH);c.stroke();if(Math.sin(t*2.6+b.bp)>.6){c.beginPath();c.arc(b.bx+b.bw/2,b.by-b.aH,2.2,0,Math.PI*2);c.fillStyle='rgba(255,55,55,.94)';c.fill();}c.restore();}
     if(b.li>=3){var rH=Math.min(b.bh*.14,VH-WY);var rG=c.createLinearGradient(b.bx,WY,b.bx,WY+rH);rG.addColorStop(0,'rgba('+rd+','+gd+','+bd+','+(b.al*.11)+')');rG.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=rG;c.fillRect(b.bx,WY,b.bw,rH);}
   });
-  // Left readability gradient
-  var lg=c.createLinearGradient(0,0,VW*.58,0);
-  lg.addColorStop(0,'rgba(0,0,0,.82)');
-  lg.addColorStop(.42,'rgba(0,0,0,.42)');
-  lg.addColorStop(1,'rgba(0,0,0,.05)');
-  c.fillStyle=lg;c.fillRect(0,0,VW,VH);
+  // Strong left overlay so text is always readable
+  var textW = VW < 700 ? VW : VW * 0.62;
+  // Solid near-black behind text
+  // On mobile, solid dark covers full width; on desktop, only 62% left side
+  c.fillStyle = 'rgba(2,2,12,0.88)';
+  var solidW = VW < 700 ? VW : textW * 0.72;
+  c.fillRect(0, 0, solidW, VH);
+  // Feathered transition into city
+  var lg = c.createLinearGradient(textW * 0.55, 0, textW, 0);
+  lg.addColorStop(0, 'rgba(2,2,12,0.88)');
+  lg.addColorStop(0.5, 'rgba(2,2,12,0.55)');
+  lg.addColorStop(1, 'rgba(2,2,12,0.0)');
+  c.fillStyle = lg;
+  c.fillRect(textW * 0.55, 0, textW * 0.45, VH);
 }
 
 /* ═══════════════════════════════════════════════════════════════
@@ -638,6 +733,9 @@ function drawSP(t){
   if(!VW||!VH)return;
   var c=CX;
   var sc=SP.sc,px=SP.px,py=SP.py;
+  // On narrow screens, draw spider semi-transparent so content stays readable
+  var spAlpha=(VW<700)?0.55:1.0;
+  c.save();c.globalAlpha=spAlpha;
   var lp=SP.legT;
   var isRun=(SP.mode==='run'&&SP.isScrolling);
   var facing=SP.runDir; // always face right on idle/swing too
@@ -897,6 +995,7 @@ function drawSP(t){
   });
 
   c.restore(); // end character transform
+  c.restore(); // end mobile alpha globalAlpha
 }
 
 /* ── WEB SHOOT EFFECTS ── */
@@ -953,12 +1052,22 @@ function drawShots(dt){
   }
 }
 
-/* ── CLICK: fires on EVERY click — capture phase ── */
+/* ── CLICK: fires on every click in capture phase — always shoots ── */
+function shouldSkipShoot(el){
+  // Only skip modal close button and hamburger (pure toggles with no interesting target)
+  if(!el) return false;
+  var id=el.id||'';
+  if(id==='vid-close-btn'||id==='ham') return true;
+  // Don't skip anything else — nav links, content buttons, all shoot
+  return false;
+}
 document.addEventListener('click', function(e){
+  if(shouldSkipShoot(e.target)) return;
   triggerShoot(e.clientX, e.clientY);
-}, true); // <-- capture=true fires BEFORE any element handler, including buttons
+}, true);
 
 document.addEventListener('touchend', function(e){
+  if(shouldSkipShoot(e.target)) return;
   var t=e.changedTouches[0];
   if(t) triggerShoot(t.clientX, t.clientY);
 }, {passive:true, capture:true});
